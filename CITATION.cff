@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Heimdall
+message: Daily top 10 AI news, in our own words.
+type: software
+authors:
+  - name: Solarity AI LLC
+    website: "https://solarityai.com"
+repository-code: "https://github.com/Solarity-AI/heimdall-daily-ai-news-web"
+license-url: "https://github.com/Solarity-AI/heimdall-daily-ai-news-web/blob/main/LICENSE"
+url: "https://solarityai.com"
