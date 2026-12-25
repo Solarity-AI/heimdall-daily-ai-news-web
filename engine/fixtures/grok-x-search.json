@@ -1,0 +1,43 @@
+{
+  "source": "grok-search-of-x",
+  "posts": [
+    {
+      "postId": "2136144985380864079",
+      "author": "GoogleDeepMind",
+      "postedAt": "2026-12-24T11:00:26-06:00",
+      "url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
+      "search": "agents",
+      "source": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/"
+    },
+    {
+      "postId": "2136113685974421903",
+      "author": "MistralAI",
+      "postedAt": "2026-12-24T08:56:04-06:00",
+      "url": "https://x.com/MistralAI/status/2136113685974421903",
+      "search": "coding",
+      "source": "https://mistral.ai/"
+    },
+    {
+      "postId": "2135891963798765935",
+      "author": "github",
+      "postedAt": "2026-12-23T18:15:01-06:00",
+      "url": "https://x.com/github/status/2135891963798765935",
+      "search": "tools",
+      "source": "https://github.blog/"
+    },
+    {
+      "postId": "2136161304981176604",
+      "author": "github",
+      "postedAt": "2026-12-24T12:05:17-06:00",
+      "url": "https://x.com/github/status/2136161304981176604",
+      "search": "tools"
+    },
+    {
+      "postId": "2136259715319689480",
+      "author": "42_gravity",
+      "postedAt": "2026-12-24T18:36:20-06:00",
+      "url": "https://x.com/42_gravity/status/2136259715319689480",
+      "search": "models"
+    }
+  ]
+}

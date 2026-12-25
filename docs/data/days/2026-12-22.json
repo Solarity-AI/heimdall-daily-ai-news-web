@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T05:40:00-06:00",
+  "items": [
+    {
+      "rank": 1,
+      "postId": "920261222010000000",
+      "author": "openai",
+      "postedAt": "2026-12-21T08:00:00-06:00",
+      "url": "https://x.com/openai/status/920261222010000000",
+      "headline": "Model tool-use note from the maker · 2026-12-22",
+      "what": "The maker's public page is the source for how a model should behave when it calls a tool. These words are ours.",
+      "why": "Agents that edit a repository need a sourced rule before they act.",
+      "topic": "models",
+      "source": "https://openai.com/",
+      "score": {
+        "new": 9,
+        "important": 10,
+        "relevant": 9
+      }
+    },
+    {
+      "rank": 2,
+      "postId": "920261222020000000",
+      "author": "anthropic",
+      "postedAt": "2026-12-21T09:00:00-06:00",
+      "url": "https://x.com/anthropic/status/920261222020000000",
+      "headline": "Agent harness update with a measured score · 2026-12-22",
+      "what": "A public page from the maker is the source for a harness that changes a coding-agent score. The words here are ours.",
+      "why": "A measured harness change is more useful than an unsourced claim.",
+      "topic": "agents",
+      "source": "https://www.anthropic.com/",
+      "score": {
+        "new": 9,
+        "important": 10,
+        "relevant": 8
+      }
+    },
+    {
+      "rank": 3,
+      "postId": "920261222030000000",
+      "author": "googledeepmind",
+      "postedAt": "2026-12-21T10:00:00-06:00",
+      "url": "https://x.com/googledeepmind/status/920261222030000000",
+      "headline": "Coding agent result tied to a public page · 2026-12-22",
+      "what": "The maker's site is the primary source for a coding result in this sample. This line is our summary.",
+      "why": "Sourced coding results belong near the top of a builder's list.",
+      "topic": "coding",
+      "source": "https://deepmind.google/",
+      "score": {
+        "new": 9,
+        "important": 9,
+        "relevant": 7
+      }
+    },
+    {
+      "rank": 4,
+      "postId": "920261222040000000",
+      "author": "xai",
+      "postedAt": "2026-12-21T11:00:00-06:00",
+      "url": "https://x.com/xai/status/920261222040000000",
+      "headline": "Research note with a public primary source · 2026-12-22",
+      "what": "A public research page is the source for this sample item. We do not copy the page.",
+      "why": "A claim without a paper or a maker page is cut.",
+      "topic": "research",
+      "source": "https://grok.com/",
+      "score": {
+        "new": 9,
+        "important": 9,
+        "relevant": 9
+      }
+    },
+    {
+      "rank": 5,
+      "postId": "920261222050000000",
+      "author": "github",
+      "postedAt": "2026-12-21T12:00:00-06:00",
+      "url": "https://x.com/github/status/920261222050000000",
+      "headline": "Developer tool note from the maker · 2026-12-22",
+      "what": "The maker's public site is the source for a tool developers can run. The summary is ours.",
+      "why": "Developer tools stay in the list when the maker is the source.",
+      "topic": "tools",
+      "source": "https://github.blog/",
+      "score": {
+        "new": 9,
+        "important": 8,
+        "relevant": 8
+      }
+    },
+    {
+      "rank": 6,
+      "postId": "920261222060000000",
+      "author": "microsoft",
+      "postedAt": "2026-12-21T13:00:00-06:00",
+      "url": "https://x.com/microsoft/status/920261222060000000",
+      "headline": "Lab publishes a product note · 2026-12-22",
+      "what": "The lab's own site is the source for a product change. A maker page outranks a repost.",
+      "why": "A price or limit change is ranked only when the maker is the source.",
+      "topic": "business",
+      "source": "https://www.microsoft.com/en-us/research/",
+      "score": {
+        "new": 9,
+        "important": 8,
+        "relevant": 7
+      }
+    },
+    {
+      "rank": 7,
+      "postId": "920261222070000000",
+      "author": "aimeta",
+      "postedAt": "2026-12-21T14:00:00-06:00",
+      "url": "https://x.com/aimeta/status/920261222070000000",
+      "headline": "Policy note with the maker's page · 2026-12-22",
+      "what": "The maker's public page is the source for a policy update in this sample. The wording is ours.",
+      "why": "Policy items stay only when a primary source answers.",
+      "topic": "policy",
+      "source": "https://ai.meta.com/",
+      "score": {
+        "new": 9,
+        "important": 7,
+        "relevant": 9
+      }
+    },
+    {
+      "rank": 8,
+      "postId": "920261222080000000",
+      "author": "nvidia",
+      "postedAt": "2026-12-21T15:00:00-06:00",
+      "url": "https://x.com/nvidia/status/920261222080000000",
+      "headline": "Hardware capacity note from the maker · 2026-12-22",
+      "what": "The maker's public site is the source for a capacity update. This sample does not quote it.",
+      "why": "Hardware changes matter when they move what can run locally.",
+      "topic": "hardware",
+      "source": "https://www.nvidia.com/",
+      "score": {
+        "new": 9,
+        "important": 7,
+        "relevant": 8
+      }
+    },
+    {
+      "rank": 9,
+      "postId": "920261222090000000",
+      "author": "huggingface",
+      "postedAt": "2026-12-21T16:00:00-06:00",
+      "url": "https://x.com/huggingface/status/920261222090000000",
+      "headline": "Open model release note on the host · 2026-12-22",
+      "what": "The host's public site is the source for an open model release. The headline is our own.",
+      "why": "Open model releases count when the files are actually published.",
+      "topic": "models",
+      "source": "https://huggingface.co/",
+      "score": {
+        "new": 8,
+        "important": 6,
+        "relevant": 7
+      }
+    },
+    {
+      "rank": 10,
+      "postId": "920261222100000000",
+      "author": "mistralai",
+      "postedAt": "2026-12-21T17:00:00-06:00",
+      "url": "https://x.com/mistralai/status/920261222100000000",
+      "headline": "Agent update from a second lab · 2026-12-22",
+      "what": "Another lab's public site is the source for an agent update. This is a different account from the other agent item.",
+      "why": "Two items is the most one account can place in a day.",
+      "topic": "agents",
+      "source": "https://mistral.ai/",
+      "score": {
+        "new": 8,
+        "important": 6,
+        "relevant": 9
+      }
+    }
+  ]
+}

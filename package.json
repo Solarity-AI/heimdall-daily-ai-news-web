@@ -1,0 +1,14 @@
+{
+  "name": "heimdall-daily-ai-news-web",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": {
+    "name": "Solarity AI LLC",
+    "url": "https://solarityai.com"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test engine/ scripts/privacy.test.mjs scripts/site.test.mjs"
+  }
+}

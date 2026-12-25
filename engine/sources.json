@@ -1,0 +1,24 @@
+{
+  "accounts": [
+    "OpenAI", "AnthropicAI", "GoogleDeepMind", "GoogleAI", "xai", "AIatMeta", "nvidia", "huggingface",
+    "MistralAI", "MSFTResearch", "github", "GitHubCopilot", "cursor_ai", "sourcegraph", "LangChainAI",
+    "llama_index", "perplexity_ai", "midjourney", "runwayml", "StabilityAI", "cohere", "karpathy",
+    "ylecun", "sama", "ClementDelangue", "weights_biases", "pytorch", "ollama", "vllm_project", "groq",
+    "replicate", "modal_labs", "databricks", "AmazonScience", "StanfordHAI", "allen_ai", "EleutherAI",
+    "fchollet", "rasbt", "jeremyphoward", "swyx", "simonw", "goodside", "DrJimFan", "AndrewYNg",
+    "JeffDean", "demishassabis", "OriolVinyalsML", "adcock_brett", "lmstudio", "cerebras", "togethercompute",
+    "fireworksai", "baseten", "anyscale", "lightningai", "mlflow", "arm", "Qualcomm", "intel", "AMD"
+  ],
+  "searches": [
+    "AI model launch",
+    "AI coding agent",
+    "AI agent fleet",
+    "on-device AI",
+    "AI phone app",
+    "AI marketing tool",
+    "model price change",
+    "AI developer tool",
+    "AI policy",
+    "AI research result"
+  ]
+}
